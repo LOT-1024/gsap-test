@@ -94,6 +94,7 @@ footer {
   font-size: clamp(8rem, 15vw, 16rem);
   line-height: 1;
   font-weight: 900;
+  white-space: nowrap;
 }
 
 @media (max-width: 768px) {
@@ -111,6 +112,7 @@ footer {
 
   .demo-text .text {
     font-size: clamp(3rem, 18vw, 8rem);
+    white-space: nowrap;
   }
 
   li {
